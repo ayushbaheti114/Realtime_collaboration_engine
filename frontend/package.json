@@ -1,0 +1,23 @@
+{
+  "name": "rce-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "interop": "node interop.mjs"
+  },
+  "dependencies": {
+    "quill": "^2.0.3",
+    "quill-cursors": "^4.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "y-quill": "^1.0.0",
+    "y-websocket": "^2.1.0",
+    "yjs": "^13.6.33"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6",
+    "ws": "^8.23.4"
+  }
+}
